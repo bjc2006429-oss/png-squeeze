@@ -25,7 +25,20 @@ mkdir -p out && MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node mai
 
 ## Practice-set result
 
-Scored with the kit's own scorer on the practice set: **698,618 / 1,000,000**, against the house baseline `fixed-paeth`'s 420,399. Every one of the 8 instances comes out smaller than the baseline (flat −50%/−45%, grey −30%/−42%, rich −14%/−12%, alpha −0.3%/−22%).
+Scored with the kit's own scorer on the practice set: **698,618 / 1,000,000**, against the house baseline `fixed-paeth`'s 420,399. Every one of the 8 instances comes out smaller than the baseline:
+
+| instance | theme | this entry | baseline | saved |
+| --- | --- | --- | --- | --- |
+| i001 | flat | 12,496 | 25,099 | −50.2% |
+| i002 | rich | 51,852 | 59,994 | −13.6% |
+| i003 | alpha | 106,935 | 107,297 | −0.3% |
+| i004 | grey | 111,699 | 159,860 | −30.1% |
+| i005 | flat | 16,553 | 30,157 | −45.1% |
+| i006 | rich | 179,219 | 203,550 | −12.0% |
+| i007 | alpha | 60,935 | 78,176 | −22.1% |
+| i008 | grey | 25,436 | 44,018 | −42.2% |
+
+The flat and grey themes gain the most (palette and colour-type reduction); the rich and alpha themes gain from the filter search and the retried `Z_FILTERED` stream.
 
 ---
 
